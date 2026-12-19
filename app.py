@@ -38,7 +38,7 @@ T3 = (11.1368, 76.9558)  # Tollgate 3, 18 km north
 
 PAGES = ["Live Map Dashboard", "Violations List", "Search Plate", "Police Alerts"]
 
-VIOLATION_KEYS = ("plate", "violation", "speed", "location", "time", "status", "fine", "pay")
+VIOLATION_KEYS = ("plate", "vehicle", "violation", "speed", "location", "time", "status", "fine", "pay")
 VIOLATIONS_SEED = [
     ("TN 38 AB 1234", "Overspeeding", "92 kmph (Limit 60)", "Junction 1", "2:14 PM", "Alert Sent to Junction 2", "₹2000", "Pending"),
     ("KA 05 MN 8890", "Red Light Jump", "-", "Junction 2", "2:09 PM", "Fine Sent", "₹1000", "Paid"),
