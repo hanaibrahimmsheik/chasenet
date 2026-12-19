@@ -767,7 +767,7 @@ def page_alerts() -> None:
 # ----------------------------------------------------------------------------
 def render_sidebar() -> None:
     with st.sidebar:
-        md('<div class="brand">🚨 ChaseNet</div><div class="brand-sub">Rotating Camera Network</div>')
+        md('<div class="brand">🚨 ChaseNet</div><div class="brand-sub">Road Safety Network</div>')
         for p in PAGES:
             st.button(
                 p,
