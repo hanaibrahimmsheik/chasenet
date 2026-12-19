@@ -22,8 +22,8 @@ import streamlit as st
 import streamlit.components.v1 as components
 
 st.set_page_config(
-    page_title="ChaseNet - Rotating Camera Network",
-    page_icon="🚨",
+    page_title="ChaseNet - Road Safety Network",
+    page_icon="📹",
     layout="wide",
     initial_sidebar_state="expanded",
 )
@@ -770,7 +770,7 @@ def page_alerts() -> None:
 # ----------------------------------------------------------------------------
 def render_sidebar() -> None:
     with st.sidebar:
-        md('<div class="brand">🚨 ChaseNet</div><div class="brand-sub">Road Safety Network</div>')
+        md('<div class="brand">Ch📹seNet</div><div class="brand-sub">Road Safety Network</div>')
         for p in PAGES:
             st.button(
                 p,
