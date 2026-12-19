@@ -445,7 +445,7 @@ MAP_TEMPLATE = """
 <script>
   const cfg = __CFG__;
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const map = L.map('map', {zoomSnap: 0.25});
+  const map = L.map('map', {zoomSnap: 0.25,scrollWheelZoom: false});
   L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
     maxZoom: 18,
     attribution: '&copy; Esri, OpenStreetMap contributors'
