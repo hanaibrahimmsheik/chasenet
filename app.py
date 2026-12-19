@@ -71,6 +71,7 @@ SEARCH_HISTORY = [
 # ----------------------------------------------------------------------------
 CSS = """
 <style>
+.stTextInput input { color: #000000 !important; background: white !important; }
 @import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&display=swap');
 
 :root{
