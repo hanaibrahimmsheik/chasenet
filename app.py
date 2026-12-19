@@ -1,5 +1,5 @@
 """
-ChaseNet - Rotating Camera Network for Road Safety
+ChaseNet - Road Safety Network for Road Safety
 Single-file Streamlit dashboard. All data is dummy data, no database needed.
 
 Run:
