@@ -5,6 +5,7 @@
 
 🔗 **Live Website:** https://chasenet-mhhfrjyahyihlwduzace9v.streamlit.app
 🎥 **Demo Video:** https://drive.google.com/file/d/1tOQfvZf__kt7ODrZ3DN9S_4vNp_Vztb3/view?usp=sharing
+📊 **Pitch Deck:** https://drive.google.com/file/d/1tveB6jzVJYYn3yWijesQYk44t1f2emqM/view?usp=sharing
 
 > ⚠️ **Note:** This demo uses simulated data for alerts, locations and ETAs to demonstrate the full workflow.
 
