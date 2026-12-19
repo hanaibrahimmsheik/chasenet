@@ -72,4 +72,4 @@ chasenet/
 - Team RizzNet
 
 ---
-Made with ❤️ by Team RizzNet | ChaseNet - Because every second saves a life.
+2026 Team RizzNet | ChaseNet - Because every second saves a life.
