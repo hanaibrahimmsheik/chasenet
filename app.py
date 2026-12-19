@@ -40,16 +40,16 @@ PAGES = ["Live Map Dashboard", "Violations List", "Search Plate", "Police Alerts
 
 VIOLATION_KEYS = ("plate", "vehicle", "violation", "speed", "location", "time", "status", "fine", "pay")
 VIOLATIONS_SEED = [
-    ("TN 38 AB 1234", "Overspeeding", "92 kmph (Limit 60)", "Junction 1", "2:14 PM", "Alert Sent to Junction 2", "₹2000", "Pending"),
-    ("KA 05 MN 8890", "Red Light Jump", "-", "Junction 2", "2:09 PM", "Fine Sent", "₹1000", "Paid"),
-    ("TN 10 CD 1122", "Overspeeding", "88 kmph (Limit 60)", "Tollgate 3", "2:01 PM", "Caught at Tollgate", "₹2000", "Pending"),
-    ("TN 42 XY 7788", "Overspeeding", "105 kmph (Limit 80)", "Junction 1", "1:48 PM", "Alert Sent", "₹5000", "Pending"),
-    ("KL 07 AK 3344", "Wrong Side", "-", "Junction 2", "1:32 PM", "Fine Sent", "₹2000", "Paid"),
-    ("TN 37 BF 9901", "Overspeeding", "78 kmph", "Junction 1", "1:15 PM", "Fine Sent", "₹1000", "Pending"),
-    ("TN 38 CJ 2210", "Red Light Jump", "-", "Tollgate 3", "12:58 PM", "Paid", "₹1000", "Paid"),
-    ("KA 01 AB 5566", "Overspeeding", "95 kmph", "Junction 1", "12:40 PM", "Alert Sent", "₹2000", "Pending"),
-    ("TN 33 DE 4455", "Overspeeding", "82 kmph", "Junction 2", "12:22 PM", "Caught", "₹2000", "Paid"),
-    ("TN 39 GH 6677", "Wrong Side", "-", "Junction 1", "12:05 PM", "Fine Sent", "₹1000", "Paid"),
+    ("TN 38 AB 1234", "Two Wheeler", "Overspeeding", "92 kmph (Limit 60)", "Junction 1", "2:14 PM", "Alert Sent to Junction 2", "₹2000", "Pending"),
+    ("KA 05 MN 8890", "Four Wheeler (Small)", "Red Light Jump", "-", "Junction 2", "2:09 PM", "Fine Sent", "₹1000", "Paid"),
+    ("TN 10 CD 1122", "Three Wheeler", "Overspeeding", "88 kmph (Limit 60)", "Tollgate 3", "2:01 PM", "Caught at Tollgate", "₹2000", "Pending"),
+    ("TN 42 XY 7788", "Heavy Vehicle", "Overspeeding", "105 kmph (Limit 80)", "Junction 1", "1:48 PM", "Alert Sent", "₹5000", "Pending"),
+    ("KL 07 AK 3344", "Two Wheeler", "Wrong Side", "-", "Junction 2", "1:32 PM", "Fine Sent", "₹2000", "Paid"),
+    ("TN 37 BF 9901", "Four Wheeler (Small)", "Overspeeding", "78 kmph", "Junction 1", "1:15 PM", "Fine Sent", "₹1000", "Pending"),
+    ("TN 38 CJ 2210", "Three Wheeler", "Red Light Jump", "-", "Tollgate 3", "12:58 PM", "Paid", "₹1000", "Paid"),
+    ("KA 01 AB 5566", "Heavy Vehicle", "Overspeeding", "95 kmph", "Junction 1", "12:40 PM", "Alert Sent", "₹2000", "Pending"),
+    ("TN 33 DE 4455", "Two Wheeler", "Overspeeding", "82 kmph", "Junction 2", "12:22 PM", "Caught", "₹2000", "Paid"),
+    ("TN 39 GH 6677", "Four Wheeler (Small)", "Wrong Side", "-", "Junction 1", "12:05 PM", "Fine Sent", "₹1000", "Paid"),
 ]
 
 FEED_SEED = [
