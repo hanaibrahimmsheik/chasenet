@@ -446,9 +446,9 @@ MAP_TEMPLATE = """
   const cfg = __CFG__;
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const map = L.map('map', {zoomSnap: 0.25});
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-    maxZoom: 18, subdomains: 'abcd',
-    attribution: '&copy; OpenStreetMap contributors &copy; CARTO'
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
+    maxZoom: 18,
+    attribution: '&copy; Esri, OpenStreetMap contributors'
   }).addTo(map);
 
   const bounds = [];
